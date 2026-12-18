@@ -30,7 +30,12 @@ export const manifesto = {
 // - href: ""        → se muestra sin enlace (proyecto aún sin publicar)
 // El orden en /proyectos es por año, del más reciente al más antiguo.
 
-export const projectCategories = ["Tiendas y plataformas", "Webs profesionales", "Marca propia"] as const;
+export const projectCategories = [
+  "Plantillas para negocios",
+  "Tiendas y plataformas",
+  "Webs profesionales",
+  "Marca propia",
+] as const;
 export type ProjectCategory = (typeof projectCategories)[number];
 
 export type Project = {
@@ -47,6 +52,41 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "navaja-club",
+    name: "Navaja Club",
+    kind: "Barbería · demo para negocios con cita",
+    category: "Plantillas para negocios",
+    year: 2026,
+    description:
+      "Plantilla para barberías, peluquerías y estética: servicios con precio y duración, equipo, galería y reserva de cita por WhatsApp. Negocio ficticio.",
+    stack: ["Next.js", "React", "Tailwind CSS"],
+    href: "https://web-negocios-cita.vercel.app",
+    featured: true,
+  },
+  {
+    slug: "llar",
+    name: "Llar",
+    kind: "Restaurante · demo de hostelería",
+    category: "Plantillas para negocios",
+    year: 2026,
+    description:
+      "Plantilla para restaurantes y bares: carta interactiva con filtros de alérgenos y dieta, horario en directo y reservas. Negocio ficticio.",
+    stack: ["Next.js", "React", "Tailwind CSS"],
+    href: "https://web-restaurantes-2027.vercel.app/es/carta",
+    featured: true,
+  },
+  {
+    slug: "ferrer-arquitectura",
+    name: "Ferrer Arquitectura",
+    kind: "Estudio de arquitectura · demo",
+    category: "Plantillas para negocios",
+    year: 2026,
+    description:
+      "Plantilla para arquitectos, ingenieros y diseñadores: modelo 3D que gira con el scroll, proyectos con ficha y servicios por fases. Negocio ficticio.",
+    stack: ["Next.js", "React", "Three.js"],
+    href: "https://web-arquitectura-2027.vercel.app",
+  },
+  {
     slug: "kaimana",
     name: "Kaimana",
     kind: "E-commerce deportivo",
@@ -56,7 +96,6 @@ export const projects: Project[] = [
       "Tienda online de deportes outdoor con sistema de reservas para clases privadas y alquiler de material.",
     stack: ["Next.js", "React", "TypeScript"],
     href: "https://kaimana-web.vercel.app",
-    featured: true,
   },
   {
     slug: "escuela-virtual-it",
@@ -80,7 +119,6 @@ export const projects: Project[] = [
       "Sitio para una creadora de contenido: muestra su trabajo y centraliza las vías de contacto.",
     stack: ["Next.js", "React", "TypeScript"],
     href: "https://portafolio-elvira-pro.vercel.app",
-    featured: true,
   },
   {
     slug: "jhondeser-streetwear",

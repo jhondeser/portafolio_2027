@@ -41,8 +41,8 @@ export default function Proyectos() {
               </Reveal>
               <Reveal delay={200}>
                 <p className={s.lead}>
-                  Tiendas, plataformas y webs que he construido para personas y negocios. Los más recientes
-                  primero.
+                  Plantillas para negocios locales, tiendas, plataformas y webs profesionales. Los más
+                  recientes primero; las demos usan negocios ficticios.
                 </p>
               </Reveal>
             </div>

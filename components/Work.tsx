@@ -17,7 +17,7 @@ export default function Work() {
             <h2 className={`display ${s.h2}`}>Proyectos</h2>
           </Reveal>
           <Reveal delay={120}>
-            <p className={s.lead}>Productos reales, en producción. Cada uno resolvió un problema concreto para alguien.</p>
+            <p className={s.lead}>Lo último que he construido: plantillas para negocios locales, plataformas y mi propia marca.</p>
           </Reveal>
         </div>
 
