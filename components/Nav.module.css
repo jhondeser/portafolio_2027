@@ -1,0 +1,116 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.6rem var(--pad-x);
+  font-size: 0.72rem;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  transition: padding 0.6s var(--ease), background-color 0.6s var(--ease), border-color 0.6s var(--ease);
+  border-bottom: 1px solid transparent;
+}
+
+.scrolled {
+  padding-block: 1rem;
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: var(--line);
+}
+
+.mark {
+  font-family: var(--font-display), sans-serif;
+  font-size: 1rem;
+  letter-spacing: var(--tracking-display);
+  color: var(--white);
+}
+
+.links {
+  display: flex;
+  gap: 2.2rem;
+  margin-inline: auto;
+}
+
+.links a {
+  position: relative;
+  color: var(--silver-dim);
+  padding-block: 0.4rem;
+  transition: color 0.4s var(--ease);
+}
+
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--white);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s var(--ease);
+}
+
+.links a:hover,
+.links a.active {
+  color: var(--white);
+}
+
+.links a.active::after {
+  transform: scaleX(1);
+}
+
+.links a.page {
+  color: var(--white);
+}
+
+.links a.firstPage {
+  margin-left: 0.2rem;
+  padding-left: 2.2rem;
+  border-left: 1px solid var(--line-strong);
+}
+
+.links a.firstPage::after {
+  left: 2.2rem;
+}
+
+.theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 40px;
+  padding: 0 1.2rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--white);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  transition: border-color 0.4s var(--ease);
+}
+
+.theme:hover {
+  border-color: var(--white);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  box-shadow: inset -3px 0 0 currentColor;
+}
+
+@media (max-width: 860px) {
+  .links {
+    display: none;
+  }
+  .theme {
+    margin-left: auto;
+  }
+}
