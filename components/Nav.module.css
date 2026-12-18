@@ -36,6 +36,7 @@
 
 .links a {
   position: relative;
+  white-space: nowrap;
   color: var(--silver-dim);
   padding-block: 0.4rem;
   transition: color 0.4s var(--ease);
@@ -104,6 +105,21 @@
   border-radius: 50%;
   border: 1px solid currentColor;
   box-shadow: inset -3px 0 0 currentColor;
+}
+
+/* Pantallas medianas: solo los enlaces a páginas, para que el menú no se parta */
+@media (max-width: 1180px) {
+  .links a:not(.page) {
+    display: none;
+  }
+  .links a.firstPage {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
+  .links a.firstPage::after {
+    left: 0;
+  }
 }
 
 @media (max-width: 860px) {

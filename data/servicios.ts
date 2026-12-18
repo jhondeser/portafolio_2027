@@ -2,8 +2,8 @@
 // Edita aquí: las dos páginas leen de este archivo.
 
 export const site = {
-  // TODO: cambia por tu dominio cuando publiques (afecta a SEO, sitemap y enlaces)
-  baseUrl: "https://jhondeser.vercel.app",
+  // Dominio publicado. Si compras un dominio propio, cámbialo aquí (afecta a SEO, sitemap y enlaces)
+  baseUrl: "https://portafolio-2027-nine.vercel.app",
   whatsapp: "34661409658", // formato internacional, sin "+" ni espacios
   areaServed: ["Valencia", "Burjassot", "L'Horta Nord", "Comunitat Valenciana"],
 };
@@ -99,14 +99,22 @@ export interface Sector {
   palette: [string, string, string]; // fondo, texto, acento de la plantilla
 }
 
-// Para añadir un nicho (oficios, barbería…), añade un objeto aquí cuando su demo exista.
+// Para añadir un nicho (oficios, reformas…), añade un objeto aquí cuando su demo esté publicada.
 export const sectors: Sector[] = [
+  {
+    name: "Negocios con cita",
+    covers: "Barberías, peluquerías, estética, uñas, fisio",
+    shows: "Servicios con precio y duración, equipo, galería de trabajos y reserva de cita por WhatsApp.",
+    demoName: "Navaja Club",
+    href: "https://web-negocios-cita.vercel.app",
+    palette: ["#111214", "#f2eee7", "#c9a46b"],
+  },
   {
     name: "Hostelería",
     covers: "Restaurantes, bares, cafeterías",
-    shows: "Carta interactiva con alérgenos, horario en directo y reservas por WhatsApp.",
+    shows: "Carta interactiva con filtros de alérgenos y dieta, horario en directo y reservas por WhatsApp.",
     demoName: "Llar",
-    href: "", // web_restaurantes (puerto 3004)
+    href: "https://web-restaurantes-2027.vercel.app/es/carta",
     palette: ["#141210", "#f3ede2", "#e0562b"],
   },
   {
@@ -114,7 +122,7 @@ export const sectors: Sector[] = [
     covers: "Arquitectura, ingeniería, diseño",
     shows: "Portfolio de proyectos con fichas, servicios por fases y contacto por tipo de encargo.",
     demoName: "Ferrer Arquitectura",
-    href: "", // web_arquitecto (puerto 3002)
+    href: "https://web-arquitectura-2027.vercel.app",
     palette: ["#f4f1ec", "#1a1917", "#b5532e"],
   },
   {
@@ -122,7 +130,7 @@ export const sectors: Sector[] = [
     covers: "Fotografía, vídeo, filmmakers",
     shows: "Galería y showreel a pantalla completa, trabajos por categoría y versión en inglés.",
     demoName: "Julián Ríos",
-    href: "", // fotografo filmaker (puerto 3003)
+    href: "", // TODO: URL de la demo de fotógrafo cuando la publiques
     palette: ["#0e0e0d", "#efebe4", "#d9442b"],
   },
 ];

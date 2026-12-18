@@ -55,7 +55,7 @@ export const projects: Project[] = [
     description:
       "Tienda online de deportes outdoor con sistema de reservas para clases privadas y alquiler de material.",
     stack: ["Next.js", "React", "TypeScript"],
-    href: "https://kaimana-odvne8npa-jhondesers-projects.vercel.app",
+    href: "https://kaimana-web.vercel.app",
     featured: true,
   },
   {
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     description:
       "La base de Xhiggs: cursos de programación, diseño de videojuegos, modelado 3D y desarrollo de software para niños y jóvenes.",
     stack: ["Next.js", "React", "MongoDB"],
-    href: "https://xhiggz.vercel.app",
+    href: "https://www.xhiggs.com",
     featured: true,
   },
   {
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     description:
       "Sitio para una creadora de contenido: muestra su trabajo y centraliza las vías de contacto.",
     stack: ["Next.js", "React", "TypeScript"],
-    href: "https://portafolio-elvira.vercel.app",
+    href: "https://portafolio-elvira-pro.vercel.app",
     featured: true,
   },
   {
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     description:
       "Tienda y manifiesto de mi marca de ropa. Modo noche/día, drops limitados y la estética que también viste este portafolio.",
     stack: ["Next.js", "React", "CSS Modules"],
-    href: "", // TODO: añade la URL cuando esté publicada
+    href: "https://marca-de-ropa-ten.vercel.app",
     featured: true,
   },
 ];
