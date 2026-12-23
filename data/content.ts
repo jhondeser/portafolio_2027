@@ -32,6 +32,7 @@ export const manifesto = {
 
 export const projectCategories = [
   "Plantillas para negocios",
+  "Producto",
   "Tiendas y plataformas",
   "Webs profesionales",
   "Marca propia",
@@ -51,6 +52,18 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "panel-crm-academias",
+    name: "Panel CRM para academias",
+    kind: "CRM y panel de administración · demo",
+    category: "Producto",
+    year: 2026,
+    description:
+      "Toda la gestión de una academia en un panel: interesados, inscripciones, pedidos y suscripciones, clases, profesores, contenido y automatizaciones. En español e inglés, con datos ficticios.",
+    stack: ["Next.js", "React", "Tailwind CSS"],
+    href: "https://crm-and-admin-panel.vercel.app",
+    featured: true,
+  },
   {
     slug: "navaja-club",
     name: "Navaja Club",
@@ -107,7 +120,6 @@ export const projects: Project[] = [
       "La base de Xhiggs: cursos de programación, diseño de videojuegos, modelado 3D y desarrollo de software para niños y jóvenes.",
     stack: ["Next.js", "React", "MongoDB"],
     href: "https://www.xhiggs.com",
-    featured: true,
   },
   {
     slug: "portafolio-elvira",
